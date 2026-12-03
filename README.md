@@ -10,6 +10,6 @@ I am very friendly, so please interact with me! I really enjoy having conversati
 
 i have multiple fandoms I am into, but the ones i particularly enjoy as of current are DogOnline, Any Daniel Mullins Game (The Hex, Inscryption, Pony Island) all Yugo Limbo games and Books (Smile For Me, Great God Grove), and a basket of other games (TBOI, MEWGENICS, Buddy Simulator, yada yada..) ill fil out movies ive enjoyed later bleggh...
 
-please dont interact: proshippers/darkshippers/people romanticize rape incest abuse yada yada, bigots, people who harass people with touch/kiss/cuddle triggers/discomforts. "mean humor" to people you dont know, ai users
+please dont interact: proshippers/darkshippers/people romanticize rape incest abuse yada yada, Dandys World Fans. bigots, people who harass people with touch/kiss/cuddle triggers/discomforts. "mean humor" to people you dont know, ai users
 
 looking for a stamp collection? https://github.com/Littlebitsy/stamptest
