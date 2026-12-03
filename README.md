@@ -1,7 +1,10 @@
 # say-hello-to-the-moon
-an introduction ! i guess? 
+
+# TREES, PLEASE DECO/COLOR https://colormytree.me/2026/01M8YPF4TFD9KSEC4PSP40C6A0 https://decomytree.net/t/D4Pwd7
+
+an introduction ! 
 ATABOOK: https://littlebit0408.atabook.org/ PLS SIGN! <3
-TREE: https://decomytree.net/t/D4Pwd7 PLS DECORATE! <3
+
 hi! i am Littlebit/Moon/whatever cosplay i am currently wearing. ENFJ .. + aries sun, moon gemini, ascendant leo, if i knew typology id put it here
 i am agender and prefer no pronouns at all, but any will work if thats too complicated.
 
